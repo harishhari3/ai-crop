@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.venv/
+
+# Environment variables (NEVER commit these)
+.env
+backend/.env
+
+# Build output
+frontend/dist/
+frontend/.vite/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
