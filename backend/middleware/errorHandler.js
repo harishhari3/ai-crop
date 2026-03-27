@@ -1,0 +1,11 @@
+const errorHandler = (err, req, res, next) => {
+  const status = err.status || 500;
+  console.error(`[ERROR] ${req.method} ${req.originalUrl} → ${err.message}`);
+  res.status(status).json({
+    success: false,
+    message: err.message || 'Internal Server Error',
+    ...(process.env.NODE_ENV === 'development' && { stack: err.stack }),
+  });
+};
+
+module.exports = errorHandler;
